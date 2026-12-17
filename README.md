@@ -2,7 +2,7 @@
 
 **Build AI environments. Not setup scripts.**
 
-Metis is an open-source CLI for scaffolding and evolving local AI development environments for **RAG**, **Agents**, and **MCP**.
+Metis is an open-source command line interface (CLI) for scaffolding and evolving local AI development environments for **RAG**, **Agents**, and **MCP**.
 
 It helps developers get from idea to a working environment quickly by generating the infrastructure, configuration, starter wiring, metadata, and diagnostics needed to start building.
 
